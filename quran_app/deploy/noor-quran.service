@@ -1,0 +1,18 @@
+[Unit]
+Description=Noor Quran — static server (Range/gzip)
+After=network.target
+
+[Service]
+Type=simple
+User=www-data
+WorkingDirectory=/var/www/noor-quran
+Environment=PORT=8080
+Environment=HOST=127.0.0.1
+ExecStart=/usr/bin/python3 /var/www/noor-quran/tools/serve.py 8080 127.0.0.1
+Restart=always
+RestartSec=3
+NoNewPrivileges=true
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

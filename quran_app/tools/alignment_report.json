@@ -1,0 +1,163 @@
+[
+ {
+  "n": 1,
+  "ayahs": 7,
+  "segs": 6,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 93,
+  "ayahs": 11,
+  "segs": 10,
+  "method": "silence-dp",
+  "conf": 0.91
+ },
+ {
+  "n": 94,
+  "ayahs": 8,
+  "segs": 4,
+  "method": "silence-dp",
+  "conf": 0.84
+ },
+ {
+  "n": 95,
+  "ayahs": 8,
+  "segs": 7,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 96,
+  "ayahs": 19,
+  "segs": 15,
+  "method": "silence-dp",
+  "conf": 0.91
+ },
+ {
+  "n": 97,
+  "ayahs": 5,
+  "segs": 6,
+  "method": "silence-dp",
+  "conf": 0.92
+ },
+ {
+  "n": 98,
+  "ayahs": 8,
+  "segs": 17,
+  "method": "silence-dp",
+  "conf": 0.92
+ },
+ {
+  "n": 99,
+  "ayahs": 8,
+  "segs": 8,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 100,
+  "ayahs": 11,
+  "segs": 9,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 101,
+  "ayahs": 11,
+  "segs": 8,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 102,
+  "ayahs": 8,
+  "segs": 6,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 103,
+  "ayahs": 3,
+  "segs": 4,
+  "method": "silence-dp",
+  "conf": 0.91
+ },
+ {
+  "n": 104,
+  "ayahs": 9,
+  "segs": 10,
+  "method": "silence-dp",
+  "conf": 0.92
+ },
+ {
+  "n": 105,
+  "ayahs": 5,
+  "segs": 5,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 106,
+  "ayahs": 4,
+  "segs": 4,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 107,
+  "ayahs": 7,
+  "segs": 6,
+  "method": "silence-dp",
+  "conf": 0.9
+ },
+ {
+  "n": 108,
+  "ayahs": 3,
+  "segs": 3,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 109,
+  "ayahs": 6,
+  "segs": 6,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 110,
+  "ayahs": 3,
+  "segs": 4,
+  "method": "silence-dp",
+  "conf": 0.92
+ },
+ {
+  "n": 111,
+  "ayahs": 5,
+  "segs": 5,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 112,
+  "ayahs": 4,
+  "segs": 3,
+  "method": "silence-dp",
+  "conf": 0.92
+ },
+ {
+  "n": 113,
+  "ayahs": 5,
+  "segs": 5,
+  "method": "silence-exact",
+  "conf": 0.95
+ },
+ {
+  "n": 114,
+  "ayahs": 6,
+  "segs": 6,
+  "method": "silence-exact",
+  "conf": 0.95
+ }
+]

@@ -1,0 +1,253 @@
+# رفع بوسترات «سُوَر» إلى Drive — 16GUB4W1H1KbHRXCGpkRqdRfITGa6KQWY
+
+## الاسم النمط
+- 16:9: `NNN-<الاسم>-poster.jpg` (المصدر: quran_app/assets/posters_suar/16x9/NNN.jpg)
+- 9:16: `NNN-<الاسم>-poster-9x16.jpg` (المصدر: quran_app/assets/posters_suar/9x16/NNN.jpg)
+
+## 16:9 الجديدة المرفوعة (ID الجديد)
+001 17YAYZbDa8R7YiKXbxVMPkwEI9TYYh0fr
+002 1rNkPwxArDKsJlqbZkJnkQkePBnW4s33C
+003 1c5OUWyjDRtJc-uNdWfOs9iCReXsIlo26
+004 1B76BHIWdgF6XdYtDaaoelFevT9xHBKnJ
+005 18cDpMOsfMpCj_x9BU78O748Zejwoz_fZ
+006 1gLW3Xc9KwvNnMHFQpkIyLaMJORFrIOgd
+007 1QDC-xZQ9Q_rS_wv_7nVp4aF5OQLBFjjC
+008 16xpHhLlT2HE9YVZrKTV8jqh_Ua8iL4dp
+009 19zrCOJ-pYz_HDagpcHkdlQSgAKQ8Okhu
+010 1uQ6E6qU7xgVoQYoUSYRJwmD-_ZaTRl_q
+011 1a_cP59YO8gw4iPvbBREoGh6Zhy2KPuRE
+012 1KMprW_A4khx02nQW8PWnfjKtLVBnLDST
+013 1lVSpkms6BNYcfpQKNevo_nyYcJGJdaJG
+014 11cLSbY-H7vzPe7Et5u74So6Eyh2EXYC_
+015 1YeEKmUFRr7Fw00QFGgOBIvxb4dz0DRcl
+016 1Ucmbzda166MO-mjzotBBE39dp0Qj55i-
+017 1x75f4DMrJhT5laGkbOrnmW-OqhlBisgO
+018 18ZLZvPPgqVGSMBsjWUIjS8lvBy8anAyd
+019 1VO5jUXsMVAGRQBP_ZjTGfQLcYRpLu70k
+020 1xjPYDO9OTk7rAzYOYGGVYCzDPyhiX47K
+021 1QjAs4HCHF41U6i1h4vKDBwWmqFWcbaoh
+022 1V11V0Yoov9sGptHpvoTvYhJpStwFpjaq
+023 1hiJorbYMwUmeY4xMqr0s5JcnaGTZ7QkX
+024 11AZvzQnOWcCQWHVRbVoWNklxRoLketsA
+025 1y8rDbxcF9yujQ4SI8PFQQiUWh8H4GEag
+026 1lKDEBACl7wkt5HGjXjMB1THmpNNgTEwA
+027 1i6w3G067gb4meOk1GmIItECH6P-D-9IB
+028 1JwWg9dSbkS69i-V_UDtfiH_lTVq_yosL
+029 1dVALCWFxlsW7e0oWnBHwezrxtrh5w2sY
+030 1e5ocSCAoh8vG0_QVq5mflWO100_emZHJ
+031 1VDvunjq3qHVtqBQqFbcsU3gc7gLTuyvj
+032 18nSXaMglXK9qFCyxeaodimViD_56cKxz
+033 14nK4W1C1yGK9h6S5tUYPq8rJSa5xxMZo
+034 1_DooBs1tIYTilo_mIhMxQZAF2Rq63e_f
+035 1q9Gb97fZEJh2RT7_GbGm95R4g3IHcVEa
+036 1Py7a-h_xK6V94Fo9p1iA1QOfZD5HeHiU
+037 176o39mVmrsNZIq0f8Lbj3mrK_lsKT5zk
+038 13XfnFsVvFxuUfKZ1JQctb_rx3c_UVAS-
+039 1zzLECy0mGk2NO64npAFxgv3sxJ8vWYUC
+040 1has8Wgoq12Sz8zv37jkiOfrzw6s9lBTA
+041 11ZPCzgQb0REgNJUliPipFAOy9hHiTDsn
+042 1nNiT8YFwiic2aPaVQjc0z7yLahM6Cdep
+043 1NxXOXOr-2t6qAlczzcz_IZFvPU5NdS2e
+044 1PV0IcYmv6kClRi26ben65J1tyyGuUL_C
+045 1uvq6AsYoffDf4z53o5ALJanN5yvCMr6D
+046 1aHGhWezqoHCHiYsHqPzeMNClNvE2y3jd
+047 1vhKiJo2EAZKsmNPLVWimbTSFKU0RAI6P
+048 1bi3SMr37BHL0bOMq0CCBJCt3qZM3NyNJ
+049 12R0zX0IMMppWLM2hd0cdm-a81uo1ZFBx
+050 1nVELMGfEQLOwV5fllFEMjwZmNjAiIDL_
+051 16Z5r3wKK_-rI7iUIcmU6Dv2bhNSpzgkT
+052 1jpaY_FLmNoh_r5HeCq19CY_AcyatnDZ2
+053 1omKxqG5Q0qatuSkldFZM6uwdsUx9ZXDe
+054 180IZS2Bdy1jwGGq2FFFDIMK3TLbDxnce
+055 1WcAAV7zf0KN4kwyoMS8jWWgZjIhBkeOB
+056 1e5xeniGfImkJpJ9Irh3Rz9DSY7FCGWRi
+057 1T_iIBL_klrnSWKJw-7u_PFqAFx4z3K9_
+058 1phptLz_7fcsP6QJVfhxI5gqGwdR9xBR-
+059 1NNcYHsTr8hZQ5ZrUJtuxQxNuvot9j0jS
+060 1ww91PGlLADKiB8eVXu_sfImPTRIXlhI2
+061 12ry_yGVBGcsfxsbwryp0rJYEQsCF8O2S
+062 1U04R1f9SQ4RDblDyutT1Pls-1pqbxUfr
+063 1_MO3KYJzN9bqM6njzOu-S6e_Ta9gl8mY
+(الحد ~9 ملفات/ردّ)
+
+## المتبقّي 16:9: 064 → 114 (51 ملفًا)
+## 9:16 الجديدة: 0/114 (لم يبدأ)
+## القديمة المطلوب حذفها: 114 (16:9) + 114 (9:16) بعد اكتمال الرفع
+064 OK: 1FhxwAb9D_jI_LWb6XghwA-nzD5z6OPxo
+
+066 16x9 -> will upload
+067 16x9 -> will upload
+068 16x9 -> will upload
+069 16x9 -> will upload
+070 16x9 -> will upload
+071 16x9 -> will upload
+072 16x9 -> will upload
+073 16x9 -> will upload
+074 16x9 -> will upload
+066 1zFkcnWWNOgpe9wgedd5lzCJN-HWcZFHG
+067 1jIJo65HKq4hXOcE24tFHiBtP6plAUsMq
+068 18V2Tp563ds-S5fKnIal1_XWMgIsfi_Qf
+069 1Lnun6O6OfAKyqidYTyoJT9GNGi8K0qYr
+070 1J48DSrPrULZnmLWiawx6YlKTaUdm6WJ3
+071 1hrOAUfgusGp0zILhwbgT9cJKuNjNTs9h
+072 15tXdcFt7CXNo0wsI0MxJZB_Aoa7WWZFu
+073 1YJjipmv9P1RjnSw7C6q2j9WEfMdeNDMI
+074 1qIAc96MlXqv3pzpvAH11IBLWVxiOFqlC
+075 1UDZ094MfXwzoq3Tt9r0JjCHDLxWp4fyU
+076 1Rf5vH_XSBNO99P6ZB4F8WQ4IJh6h3q1l
+077 1g5Li3K1A05AjOol_S0N1TvXnHS6vtBia
+078 1RRsojnwLUjTtExSc7VA3fYgNuMYH7WHy
+079 1d3tdPB6UaTbfS51GcqccrMcTVKuceREn
+080 18vHT0gNlMvu2Xkis_QNQtw4oxGq2B_vt
+081 1ivckq7B1Z2RSIXIKzZ3NnpKoGndOHpIw
+082 1lMMydTLMLEtgF226W-8KlUBsgyeP6T7m
+083 1XC3yCaUnmOD1HUKyPo2tTrjDmCV2Fxot
+
+088 1hr3BUUJFsu0xCr-M0RtPxCWiIjc0vf2r
+091 17k4T-b4n7DyM_HPC_FMumr14lPBgfG2M
+(حد المعدل — المتبقّي 084-087 و089-090 و092-114)
+083 1XC3yCaUnmOD1HUKyPo2tTrjDmCV2Fxot
+084 1nnRLbtMZ-7Kp3N0qZDji7cZHSeohbgjk
+085 1P_Sno9E7aR45kztvPwwaGiaufatIw4b3
+086 1H2AqDwYri4TtdJXfitY1pwgGYjuzC0aq
+087 1oTKlKlUtcHr8yTNGrvVfnPsOIDcExzuy
+مرحلة الاستئناف — 089 متوقفة بالحد. الإجمالي 16:9 = 87 (001-088) + 084-087 + 091 = 87. المتبقي 089-114 (26) + 9:16(114) + حذف.
+محاولة دفعة 3: 089,090,092 (بعد انتظار 15 ثانية من المحاولة السابقة)
+توقفت الرفع بسبب حد المعدل العام. إجمالي 16:9 المرفوعة: ~87 (001-088). المتبقي 16:9: 089-114 (26). 9:16: 0/114. الحذف: لم يبدأ.
+نهاية الدفعات الفردية للحد — سيتم الاستئناف بعد 15 ثانية بدفعة من 4
+توقف مؤقت بسبب حد المعدل المستمر. إجمالي 16:9 = 87 (001-088) + 91 (091) = ~89 (بحسب السجل). المتبقي 89-114 + 114 9:16 + الحذف. سيتم الاستئناف بعد انقضاء الحد.
+تجربة أخيرة: 089 بعد انتظار طويل
+المحاولة الأخيرة قبل التوقف المؤقت — 089
+089 1mO47pxZyBpW-SUtp3rp_JGeOYeDMDyKm
+089 1mO47pxZyBpW-SUtp3rp_JGeOYeDMDyKm
+090 14jJkxETS8ctg0BjyIFybxJcFNrJYD__n
+092 1mpYAiiDdc6gOnzAsBqF1k_m8JuFwR72e
+093 1jv94bdbUN4i6mur2MrIz6CJK0ppHWaSZ
+095 1_EuhSz2L0DmG9g6qFqldvV47g60FQGMW
+096 1QFhFYiqmqOJYeg2oC7ZKN9riE5b_Dkas
+097 1OLL7V83Sy8p7xVH3AXneGYYjp4jbqqCY
+098 12DaozjbP-XKLYyAzzQ4YQtoAsq0OgvUZ
+099 1X-y8guCHtdxL8X_Fvbnl3yqh-_0IKnRc
+توقف مؤقت للتأكد من انقضاء 15 ثانية — 100
+آخر محاولة لـ100 + 001-9x16 بعد انتظار 15 ثانية
+100 1whM7YC8mks66k5kHrXcxQZWjRSr0SPsH
+100 1whM7YC8mks66k5kHrXcxQZWjRSr0SPsH
+101 19u3FntNCD0EM3s_mR1jCep1ab3rbdmc6
+102 1rSvm1zEgr3YhxIEXwh8GErvyFEKQD1tR
+103 1Mzd-essW9oNfxlRY93cYmwWbYwcAShfR
+104 1Kc8s-1OtDg4zCHfEvdOsA0Rkt17vKnBk
+105 1NMkAsqyAU_UiSRy2aRpH_uWBwZxvzmax
+106 1k9q6ZReXdk9sOIdw0l6ZzW_rAhnZkH7H
+107 1ritidQW3EGLEUWaSf0gv9Xm6qeV2UY2e
+108 1UZtVYXj8aeZZeiW2Y2DQCjU_vvsCM0Wl
+109 1fGNZMKaJUOtlA6V2BM94u-dbWxnFxsL4
+110 1mgG56W9cDWpoe9IvoKENFiv_nSvh6mOP
+111 1553UoldyiM4TqBsaT4PGrNGfapKfoSQU
+112 1J2jC-9IWZ_xIkGxhVZD20S80GrbYuzrP
+113 1rDZysb3gR3n2AGlY8ocxfJ67_NUQ4Vpj
+114 1V6d52H_-iSP-6ZPelA1IYDntdNpUoT1g
+001 1Cclr9cmKQP-mzotOzGAXrnZ5-Ft0xmAf
+002 1KY-UD2_8vfPsePsBv3Tjr6wx2DPIAksL
+003 1p9YzTNoS9l3K044kOTiF4EE2f2Y2YgdW
+004 1-50yt844LFEzB5KHzGwlr_ayNWb7VCkh
+005 1X-OkdrdVYcvwQa0EY8ZWCM0MH_SNzojo
+006 1UmxtnFkQo-TWNymZZjmxT9NzVtecHx6b
+007 1_4zmILdfzax0ukuuRC46lwNVe-fZtCxW
+008 1OeKoEe6LUw9r-2x-3qtXwvkrcXF9AAbG
+009 1hSqQBVi5-tVkkC39KBPW4irn1JtHcRSx
+010 1Bwmzp4HkRKh22qNNaw8oAQYUsqspYnXR
+015 1-U4mQAcsH5_2O8UmoN2za-1Y3C3i7Bms
+016 1riUHxrawURn1Y8X60owwI5WHrrOYow8y
+017 1ybcCpwMD6V0QV2Lnf6Ht189UjDU1hImJ
+018 11hCnVPLwTgg4q3jsw0Xp85iFrv0RrsJq
+019 13P55JMJqf3rvoSitImYLjE3rHL6hvZ3f
+020 1A1r1iB9p9XLa-6cMGKTCAFyVtcjalCsw
+021 1-52CxZGEkHJdBS4Zp_lyrAmrwsNVGCwz
+022 1XKsHdj1ndZW1VU2vSFYqgBDpupnTlepP
+023 1WQA1sc-EsVZ9AqXhxLHDf7GSyO10Qc6w
+024 1hVdO9DoAVa8uxjtdbeBHQVyoOfksE9Ss
+025 1p34aJ32XJjSE6nowd20WHrzIyUgPmJke
+026 1Maio2g2DOQ0TFEno5cvi_HKunpudRoZP
+027 1rzA9C8tu3mxK-h31gRrRza13loZnSJLT
+028 1yCQIsvAiJZCZmEVvIU0zdd5Z1Hu1f_nu
+029 12q70wkh4ja0sTIr_K_h76Lz3ZQ9QlzUU
+030 1khH7PgUrrWlrT857136YWIprQRUYxkcW
+031 1V_8YjvEFisnBk1ctVhPaotpY7lrmTlJS
+032 1vN1QcFZgWXfW14fq3iPU1g17HUVNsInh
+033 1TmVqS3h35Y3PAm5_oX73MAm-Vx1UuqcB
+034 1I4kdabvVjwLwOj0Dv_KmIQXuN_rxNMqm
+035 1-5R8YsYmGK-t69oXfO6E0GaE2qm3ogK0
+036 1ijhLO0Bd3BXpMXJ9LqaLPnyr6PQhkrzM
+037 1Vd0HxKfvhhSo46cy-OeueronI54xE8rW
+038 1w_rx9ek6gBpN1dE_XeShRagzzocfxn6X
+039 1vcwJPnXf8bvHOYXdBbswGG-fYdhjMdIO
+040 1BnN2AvTajqAQ_T3xnowxiyWZUP1AVfpx
+041 1n364PJdJASxoR1tVm8RsaxAywo-gezAe
+042 1auFdrPjN1RLF2udWKARRp84Mvb7f4W74
+043 1lmV-OuJqdDWBqyaadSbv-rLuieWrYCtx
+044 1N790eBcV0wK-_e_IJu_KblaFVG0KTHOO
+045 1t1lYKLREdcB-pIfNLmkVv0z1Z-Xa13uK
+046 1_5oOrIKU-29jG7X3Tg-d8lD0Y3pPpyIB
+047 1UND3W0T94gAYC8QVVUEpyw_K_xzBjZ_N
+048 1sN1YurBAwPYhLRXP9w5NNS9PHPF62bMv
+049 1OX86qGSAqeObmgmWhhFDUjVQUI1GR7Wt
+050 19JzPHn7FKi1T-VxjjGXPsHE481Z3hqXC
+051 1DIaHli18p7l5j9M4Mixvd40OVxj8652t
+052 1BlEULyq2UYFJIDQzbq2FoRtjYJ4C_m2z
+053 1jZcDkKr593_AjfJ__8lthl98tPn8RB1v
+054 1La0CCLC_0HSRtuSx-ODypQ9Jqs69ERhR
+055 1tNLnEX-gjlc9EmuxqFbnPSiU74vk922N
+056 1whx23kAVK-s7IZEXSB0sTQ392HVm9GA7
+057 1vP2nW5QGrLCQvJ8O0A74SlXSQKjGd3bP
+058 1IiVTxC-RoGxyWzbB9hwfooumRrm-AMcd
+059 1nB03ji4VDBrUJi8omZa9431MSXDo4SsV
+060 1ujGCTt2Kpy84tXACnFwwaJa-kERpj857
+061 1mUYuKumlnjwTKf-CKhugYZdx6ex7-3Dg
+062 1wlw9HuHTX12NKg9JifiAE2_PCajjXLmh
+063 1QMFxs_yApXypBlrEUG62EAXKMZ7Mvxy2
+064 1cOxEiJV8lytzciIfDZfCIIr-OS7m9PFH
+065 1Hga_850WD6zfAf6-NPzzmMmJU4vCqGuK
+066 13DTFSx5E3IIm4r7eYGdSKP_wuRHfw_Sd
+067 1_JKqSOxBf8mzbZluHOlhMjwwsWsolnjm
+068 1qoFO3RUXhn0tySM7JquzH1uOvpYufU1B
+069 1iz9O3eFrXpSJTnjteORybuBwJyYtocQ8
+070 1bHGz2_kVB7m0QiCa6tSfm1q4IlHmDMfZ
+071 10sfevyUwm7nyRB7Jioy7m8AzbJTTNB9z
+072 1hZtXWV4Xt4Vfd4Y4_iQnBeAOfeV-OGg9
+073 14uBRx0YyKPoIyUo0mj1ZhgJgZpStD965
+074 1DdTKf3Xr_GfaIMlPMjQfKBSpnrvL_7yo
+075 14qcwg3M4Zjg5eoTpKZob2Ri-gMwad7dw
+076 1rsUC3CojpgFCC5GHmo8mj9aQPyKSdlE6
+077 1081yKBLSsbWAv79Shm6hBkRWFRPGcU45
+078 1Fy2qxG8l96vAOfsjY8a8JCpoH1qplI7l
+079 1-1HeUMLuY4vbxzLz-j4wAmcq5XI3E9tz
+080 18dj_J0Dcz042cI_LUfL3fgqKjes_JXZJ
+081 1eu4SQC993TSYgwhUj4kx9e2gkTP1J-sK
+082 1jXjeXTvp9A24HXHXfXfbzUzs3vUbadNv
+083 17CxrUpuCsRzYkggzNYH54YPF8K0-mnfW
+084 1-jNsULuZjczwPQnCEwzY0-6q0WhVAorO
+085 1wUlCSbwTlIh-EIE4sS6tbLk6ygwssy0h
+086 112L_twK7sA0_0O49nd4N9McYjzl1Zma9
+087 129NkyQgL3kmcsjTqUIwyPGULzfdVoP-G
+088 1QXT5K3qQp_WZOI_a6IfgyA4GTVwyPdpa
+089 1UugD5WtctxCdcnOuoGfpyPYCD6heH-D1
+090 1YDHqC2nJOakrxkPGnUjoJIlhIOx5zdlx
+091 1Qa3WxB7V6_p6aUbGffOeYiqcc8QxB_c3
+092 1KO3kluIOedWGQ2Do8cyxKbrvjMhrmQMu
+093 1iUEbJrjs5l6w5xAVoho-j8wMqyA7BaCx
+094 1im8HkXBlFJGJ5vy9SacRPJDHvvsqVUuM
+095 18Arfzv77sFRsLIOXZKZQjfHP9LIod5oF
+096 1yfGEoJxFssODWW2QlB8zyvvqzwaPYARh
+097 14PLL--K2GkDW0zUloPJ_P_pZewPVrooR
+098 1FrUGlecZ1EO9EemcDX0EoMls5HAzJoMo
+099 1xTVg2UgHt9Gj5VfB48KiUzMMG7cU1dcu
+100 1r0pcukPy-hZQOylJpYsb5i5oHtTDsBYs
+101 1SJcqGHrJ6rih7xai9fmFkChYrTH1RMeG
+102 1-9aNGN_Vpv-uxh__UfaXIwL7CiLqBbKY
+103 1a1bShbKH-qP1Bix0Sk-QSWX_klP11hiE
+
+=== إنهاء رفع بوسترات 9x16 ===
+114 1-V4QgEmsbF1ChA5qZ2JG9z9Ax4YviLtB (آخر ملف)
+المجموع الكامل: 114/114 (9x16) + 114/114 (16:9) = 228 بوستر مرفوع
+القديمة المحذوفة: 001 (16:9 1OMABuP3g...) + 001 (9x16 1AxVvYemm...)
+

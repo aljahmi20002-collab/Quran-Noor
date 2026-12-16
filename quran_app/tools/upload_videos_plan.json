@@ -1,0 +1,779 @@
+[
+ {
+  "n": 1,
+  "name": "الفاتحة",
+  "mb": 0.7,
+  "path": "assets/videos/1/surah.mp4",
+  "drive": "001-الفاتحة.mp4"
+ },
+ {
+  "n": 5,
+  "name": "المائدة",
+  "mb": 77.1,
+  "path": "assets/videos/5/surah.mp4",
+  "drive": "005-المائدة.mp4"
+ },
+ {
+  "n": 6,
+  "name": "الأنعام",
+  "mb": 73.6,
+  "path": "assets/videos/6/surah.mp4",
+  "drive": "006-الأنعام.mp4"
+ },
+ {
+  "n": 7,
+  "name": "الأعراف",
+  "mb": 80.0,
+  "path": "assets/videos/7/surah.mp4",
+  "drive": "007-الأعراف.mp4"
+ },
+ {
+  "n": 8,
+  "name": "الأنفال",
+  "mb": 32.4,
+  "path": "assets/videos/8/surah.mp4",
+  "drive": "008-الأنفال.mp4"
+ },
+ {
+  "n": 9,
+  "name": "التوبة",
+  "mb": 59.8,
+  "path": "assets/videos/9/surah.mp4",
+  "drive": "009-التوبة.mp4"
+ },
+ {
+  "n": 10,
+  "name": "يونس",
+  "mb": 46.9,
+  "path": "assets/videos/10/surah.mp4",
+  "drive": "010-يونس.mp4"
+ },
+ {
+  "n": 11,
+  "name": "هود",
+  "mb": 50.2,
+  "path": "assets/videos/11/surah.mp4",
+  "drive": "011-هود.mp4"
+ },
+ {
+  "n": 12,
+  "name": "يوسف",
+  "mb": 48.4,
+  "path": "assets/videos/12/surah.mp4",
+  "drive": "012-يوسف.mp4"
+ },
+ {
+  "n": 13,
+  "name": "الرعد",
+  "mb": 21.4,
+  "path": "assets/videos/13/surah.mp4",
+  "drive": "013-الرعد.mp4"
+ },
+ {
+  "n": 14,
+  "name": "إبراهيم",
+  "mb": 20.2,
+  "path": "assets/videos/14/surah.mp4",
+  "drive": "014-إبراهيم.mp4"
+ },
+ {
+  "n": 15,
+  "name": "الحجر",
+  "mb": 13.7,
+  "path": "assets/videos/15/surah.mp4",
+  "drive": "015-الحجر.mp4"
+ },
+ {
+  "n": 16,
+  "name": "النحل",
+  "mb": 39.0,
+  "path": "assets/videos/16/surah.mp4",
+  "drive": "016-النحل.mp4"
+ },
+ {
+  "n": 17,
+  "name": "الإسراء",
+  "mb": 33.6,
+  "path": "assets/videos/17/surah.mp4",
+  "drive": "017-الإسراء.mp4"
+ },
+ {
+  "n": 18,
+  "name": "الكهف",
+  "mb": 37.3,
+  "path": "assets/videos/18/surah.mp4",
+  "drive": "018-الكهف.mp4"
+ },
+ {
+  "n": 19,
+  "name": "مريم",
+  "mb": 20.7,
+  "path": "assets/videos/19/surah.mp4",
+  "drive": "019-مريم.mp4"
+ },
+ {
+  "n": 20,
+  "name": "طه",
+  "mb": 27.6,
+  "path": "assets/videos/20/surah.mp4",
+  "drive": "020-طه.mp4"
+ },
+ {
+  "n": 21,
+  "name": "الأنبياء",
+  "mb": 28.5,
+  "path": "assets/videos/21/surah.mp4",
+  "drive": "021-الأنبياء.mp4"
+ },
+ {
+  "n": 22,
+  "name": "الحج",
+  "mb": 30.0,
+  "path": "assets/videos/22/surah.mp4",
+  "drive": "022-الحج.mp4"
+ },
+ {
+  "n": 23,
+  "name": "المؤمنون",
+  "mb": 23.6,
+  "path": "assets/videos/23/surah.mp4",
+  "drive": "023-المؤمنون.mp4"
+ },
+ {
+  "n": 24,
+  "name": "النور",
+  "mb": 33.6,
+  "path": "assets/videos/24/surah.mp4",
+  "drive": "024-النور.mp4"
+ },
+ {
+  "n": 25,
+  "name": "الفرقان",
+  "mb": 18.6,
+  "path": "assets/videos/25/surah.mp4",
+  "drive": "025-الفرقان.mp4"
+ },
+ {
+  "n": 26,
+  "name": "الشعراء",
+  "mb": 26.5,
+  "path": "assets/videos/26/surah.mp4",
+  "drive": "026-الشعراء.mp4"
+ },
+ {
+  "n": 27,
+  "name": "النمل",
+  "mb": 25.1,
+  "path": "assets/videos/27/surah.mp4",
+  "drive": "027-النمل.mp4"
+ },
+ {
+  "n": 28,
+  "name": "القصص",
+  "mb": 31.9,
+  "path": "assets/videos/28/surah.mp4",
+  "drive": "028-القصص.mp4"
+ },
+ {
+  "n": 29,
+  "name": "العنكبوت",
+  "mb": 21.8,
+  "path": "assets/videos/29/surah.mp4",
+  "drive": "029-العنكبوت.mp4"
+ },
+ {
+  "n": 30,
+  "name": "الروم",
+  "mb": 18.1,
+  "path": "assets/videos/30/surah.mp4",
+  "drive": "030-الروم.mp4"
+ },
+ {
+  "n": 31,
+  "name": "لقمان",
+  "mb": 11.5,
+  "path": "assets/videos/31/surah.mp4",
+  "drive": "031-لقمان.mp4"
+ },
+ {
+  "n": 32,
+  "name": "السجدة",
+  "mb": 7.7,
+  "path": "assets/videos/32/surah.mp4",
+  "drive": "032-السجدة.mp4"
+ },
+ {
+  "n": 33,
+  "name": "الأحزاب",
+  "mb": 30.9,
+  "path": "assets/videos/33/surah.mp4",
+  "drive": "033-الأحزاب.mp4"
+ },
+ {
+  "n": 34,
+  "name": "سبأ",
+  "mb": 19.3,
+  "path": "assets/videos/34/surah.mp4",
+  "drive": "034-سبأ.mp4"
+ },
+ {
+  "n": 35,
+  "name": "فاطر",
+  "mb": 18.2,
+  "path": "assets/videos/35/surah.mp4",
+  "drive": "035-فاطر.mp4"
+ },
+ {
+  "n": 36,
+  "name": "يس",
+  "mb": 15.5,
+  "path": "assets/videos/36/surah.mp4",
+  "drive": "036-يس.mp4"
+ },
+ {
+  "n": 37,
+  "name": "الصافات",
+  "mb": 20.0,
+  "path": "assets/videos/37/surah.mp4",
+  "drive": "037-الصافات.mp4"
+ },
+ {
+  "n": 38,
+  "name": "ص",
+  "mb": 16.3,
+  "path": "assets/videos/38/surah.mp4",
+  "drive": "038-ص.mp4"
+ },
+ {
+  "n": 39,
+  "name": "الزمر",
+  "mb": 26.9,
+  "path": "assets/videos/39/surah.mp4",
+  "drive": "039-الزمر.mp4"
+ },
+ {
+  "n": 40,
+  "name": "غافر",
+  "mb": 25.4,
+  "path": "assets/videos/40/surah.mp4",
+  "drive": "040-غافر.mp4"
+ },
+ {
+  "n": 41,
+  "name": "فصلت",
+  "mb": 17.2,
+  "path": "assets/videos/41/surah.mp4",
+  "drive": "041-فصلت.mp4"
+ },
+ {
+  "n": 42,
+  "name": "الشورى",
+  "mb": 18.3,
+  "path": "assets/videos/42/surah.mp4",
+  "drive": "042-الشورى.mp4"
+ },
+ {
+  "n": 43,
+  "name": "الزخرف",
+  "mb": 17.1,
+  "path": "assets/videos/43/surah.mp4",
+  "drive": "043-الزخرف.mp4"
+ },
+ {
+  "n": 44,
+  "name": "الدخان",
+  "mb": 6.9,
+  "path": "assets/videos/44/surah.mp4",
+  "drive": "044-الدخان.mp4"
+ },
+ {
+  "n": 45,
+  "name": "الجاثية",
+  "mb": 10.2,
+  "path": "assets/videos/45/surah.mp4",
+  "drive": "045-الجاثية.mp4"
+ },
+ {
+  "n": 46,
+  "name": "الأحقاف",
+  "mb": 13.5,
+  "path": "assets/videos/46/surah.mp4",
+  "drive": "046-الأحقاف.mp4"
+ },
+ {
+  "n": 47,
+  "name": "محمد",
+  "mb": 11.9,
+  "path": "assets/videos/47/surah.mp4",
+  "drive": "047-محمد.mp4"
+ },
+ {
+  "n": 48,
+  "name": "الفتح",
+  "mb": 14.2,
+  "path": "assets/videos/48/surah.mp4",
+  "drive": "048-الفتح.mp4"
+ },
+ {
+  "n": 49,
+  "name": "الحجرات",
+  "mb": 8.8,
+  "path": "assets/videos/49/surah.mp4",
+  "drive": "049-الحجرات.mp4"
+ },
+ {
+  "n": 50,
+  "name": "ق",
+  "mb": 7.2,
+  "path": "assets/videos/50/surah.mp4",
+  "drive": "050-ق.mp4"
+ },
+ {
+  "n": 51,
+  "name": "الذاريات",
+  "mb": 6.9,
+  "path": "assets/videos/51/surah.mp4",
+  "drive": "051-الذاريات.mp4"
+ },
+ {
+  "n": 52,
+  "name": "الطور",
+  "mb": 6.1,
+  "path": "assets/videos/52/surah.mp4",
+  "drive": "052-الطور.mp4"
+ },
+ {
+  "n": 53,
+  "name": "النجم",
+  "mb": 7.1,
+  "path": "assets/videos/53/surah.mp4",
+  "drive": "053-النجم.mp4"
+ },
+ {
+  "n": 54,
+  "name": "القمر",
+  "mb": 7.3,
+  "path": "assets/videos/54/surah.mp4",
+  "drive": "054-القمر.mp4"
+ },
+ {
+  "n": 55,
+  "name": "الرحمن",
+  "mb": 8.4,
+  "path": "assets/videos/55/surah.mp4",
+  "drive": "055-الرحمن.mp4"
+ },
+ {
+  "n": 56,
+  "name": "الواقعة",
+  "mb": 9.8,
+  "path": "assets/videos/56/surah.mp4",
+  "drive": "056-الواقعة.mp4"
+ },
+ {
+  "n": 57,
+  "name": "الحديد",
+  "mb": 16.2,
+  "path": "assets/videos/57/surah.mp4",
+  "drive": "057-الحديد.mp4"
+ },
+ {
+  "n": 58,
+  "name": "المجادلة",
+  "mb": 11.5,
+  "path": "assets/videos/58/surah.mp4",
+  "drive": "058-المجادلة.mp4"
+ },
+ {
+  "n": 59,
+  "name": "الحشر",
+  "mb": 10.7,
+  "path": "assets/videos/59/surah.mp4",
+  "drive": "059-الحشر.mp4"
+ },
+ {
+  "n": 60,
+  "name": "الممتحنة",
+  "mb": 9.6,
+  "path": "assets/videos/60/surah.mp4",
+  "drive": "060-الممتحنة.mp4"
+ },
+ {
+  "n": 61,
+  "name": "الصف",
+  "mb": 4.9,
+  "path": "assets/videos/61/surah.mp4",
+  "drive": "061-الصف.mp4"
+ },
+ {
+  "n": 62,
+  "name": "الجمعة",
+  "mb": 3.8,
+  "path": "assets/videos/62/surah.mp4",
+  "drive": "062-الجمعة.mp4"
+ },
+ {
+  "n": 63,
+  "name": "المنافقون",
+  "mb": 4.1,
+  "path": "assets/videos/63/surah.mp4",
+  "drive": "063-المنافقون.mp4"
+ },
+ {
+  "n": 64,
+  "name": "التغابن",
+  "mb": 5.2,
+  "path": "assets/videos/64/surah.mp4",
+  "drive": "064-التغابن.mp4"
+ },
+ {
+  "n": 65,
+  "name": "الطلاق",
+  "mb": 7.4,
+  "path": "assets/videos/65/surah.mp4",
+  "drive": "065-الطلاق.mp4"
+ },
+ {
+  "n": 66,
+  "name": "التحريم",
+  "mb": 7.0,
+  "path": "assets/videos/66/surah.mp4",
+  "drive": "066-التحريم.mp4"
+ },
+ {
+  "n": 67,
+  "name": "الملك",
+  "mb": 7.0,
+  "path": "assets/videos/67/surah.mp4",
+  "drive": "067-الملك.mp4"
+ },
+ {
+  "n": 68,
+  "name": "القلم",
+  "mb": 6.9,
+  "path": "assets/videos/68/surah.mp4",
+  "drive": "068-القلم.mp4"
+ },
+ {
+  "n": 69,
+  "name": "الحاقة",
+  "mb": 6.2,
+  "path": "assets/videos/69/surah.mp4",
+  "drive": "069-الحاقة.mp4"
+ },
+ {
+  "n": 70,
+  "name": "المعارج",
+  "mb": 5.4,
+  "path": "assets/videos/70/surah.mp4",
+  "drive": "070-المعارج.mp4"
+ },
+ {
+  "n": 71,
+  "name": "نوح",
+  "mb": 5.5,
+  "path": "assets/videos/71/surah.mp4",
+  "drive": "071-نوح.mp4"
+ },
+ {
+  "n": 72,
+  "name": "الجن",
+  "mb": 6.2,
+  "path": "assets/videos/72/surah.mp4",
+  "drive": "072-الجن.mp4"
+ },
+ {
+  "n": 73,
+  "name": "المزمل",
+  "mb": 5.1,
+  "path": "assets/videos/73/surah.mp4",
+  "drive": "073-المزمل.mp4"
+ },
+ {
+  "n": 74,
+  "name": "المدثر",
+  "mb": 6.6,
+  "path": "assets/videos/74/surah.mp4",
+  "drive": "074-المدثر.mp4"
+ },
+ {
+  "n": 75,
+  "name": "القيامة",
+  "mb": 3.8,
+  "path": "assets/videos/75/surah.mp4",
+  "drive": "075-القيامة.mp4"
+ },
+ {
+  "n": 76,
+  "name": "الإنسان",
+  "mb": 6.5,
+  "path": "assets/videos/76/surah.mp4",
+  "drive": "076-الإنسان.mp4"
+ },
+ {
+  "n": 77,
+  "name": "المرسلات",
+  "mb": 4.8,
+  "path": "assets/videos/77/surah.mp4",
+  "drive": "077-المرسلات.mp4"
+ },
+ {
+  "n": 78,
+  "name": "النبأ",
+  "mb": 5.2,
+  "path": "assets/videos/78/surah.mp4",
+  "drive": "078-النبأ.mp4"
+ },
+ {
+  "n": 79,
+  "name": "النازعات",
+  "mb": 4.8,
+  "path": "assets/videos/79/surah.mp4",
+  "drive": "079-النازعات.mp4"
+ },
+ {
+  "n": 80,
+  "name": "عبس",
+  "mb": 3.7,
+  "path": "assets/videos/80/surah.mp4",
+  "drive": "080-عبس.mp4"
+ },
+ {
+  "n": 81,
+  "name": "التكوير",
+  "mb": 2.8,
+  "path": "assets/videos/81/surah.mp4",
+  "drive": "081-التكوير.mp4"
+ },
+ {
+  "n": 82,
+  "name": "الانفطار",
+  "mb": 2.0,
+  "path": "assets/videos/82/surah.mp4",
+  "drive": "082-الانفطار.mp4"
+ },
+ {
+  "n": 83,
+  "name": "المطففين",
+  "mb": 4.5,
+  "path": "assets/videos/83/surah.mp4",
+  "drive": "083-المطففين.mp4"
+ },
+ {
+  "n": 84,
+  "name": "الانشقاق",
+  "mb": 2.9,
+  "path": "assets/videos/84/surah.mp4",
+  "drive": "084-الانشقاق.mp4"
+ },
+ {
+  "n": 85,
+  "name": "البروج",
+  "mb": 2.9,
+  "path": "assets/videos/85/surah.mp4",
+  "drive": "085-البروج.mp4"
+ },
+ {
+  "n": 86,
+  "name": "الطارق",
+  "mb": 1.7,
+  "path": "assets/videos/86/surah.mp4",
+  "drive": "086-الطارق.mp4"
+ },
+ {
+  "n": 87,
+  "name": "الأعلى",
+  "mb": 1.9,
+  "path": "assets/videos/87/surah.mp4",
+  "drive": "087-الأعلى.mp4"
+ },
+ {
+  "n": 88,
+  "name": "الغاشية",
+  "mb": 2.4,
+  "path": "assets/videos/88/surah.mp4",
+  "drive": "088-الغاشية.mp4"
+ },
+ {
+  "n": 89,
+  "name": "الفجر",
+  "mb": 3.5,
+  "path": "assets/videos/89/surah.mp4",
+  "drive": "089-الفجر.mp4"
+ },
+ {
+  "n": 90,
+  "name": "البلد",
+  "mb": 2.0,
+  "path": "assets/videos/90/surah.mp4",
+  "drive": "090-البلد.mp4"
+ },
+ {
+  "n": 91,
+  "name": "الشمس",
+  "mb": 1.5,
+  "path": "assets/videos/91/surah.mp4",
+  "drive": "091-الشمس.mp4"
+ },
+ {
+  "n": 92,
+  "name": "الليل",
+  "mb": 2.0,
+  "path": "assets/videos/92/surah.mp4",
+  "drive": "092-الليل.mp4"
+ },
+ {
+  "n": 93,
+  "name": "الضحى",
+  "mb": 1.0,
+  "path": "assets/videos/93/surah.mp4",
+  "drive": "093-الضحى.mp4"
+ },
+ {
+  "n": 94,
+  "name": "الشرح",
+  "mb": 0.6,
+  "path": "assets/videos/94/surah.mp4",
+  "drive": "094-الشرح.mp4"
+ },
+ {
+  "n": 95,
+  "name": "التين",
+  "mb": 0.8,
+  "path": "assets/videos/95/surah.mp4",
+  "drive": "095-التين.mp4"
+ },
+ {
+  "n": 96,
+  "name": "العلق",
+  "mb": 1.8,
+  "path": "assets/videos/96/surah.mp4",
+  "drive": "096-العلق.mp4"
+ },
+ {
+  "n": 97,
+  "name": "القدر",
+  "mb": 0.7,
+  "path": "assets/videos/97/surah.mp4",
+  "drive": "097-القدر.mp4"
+ },
+ {
+  "n": 98,
+  "name": "البينة",
+  "mb": 2.8,
+  "path": "assets/videos/98/surah.mp4",
+  "drive": "098-البينة.mp4"
+ },
+ {
+  "n": 99,
+  "name": "الزلزلة",
+  "mb": 0.9,
+  "path": "assets/videos/99/surah.mp4",
+  "drive": "099-الزلزلة.mp4"
+ },
+ {
+  "n": 100,
+  "name": "العاديات",
+  "mb": 0.9,
+  "path": "assets/videos/100/surah.mp4",
+  "drive": "100-العاديات.mp4"
+ },
+ {
+  "n": 101,
+  "name": "القارعة",
+  "mb": 0.9,
+  "path": "assets/videos/101/surah.mp4",
+  "drive": "101-القارعة.mp4"
+ },
+ {
+  "n": 102,
+  "name": "التكاثر",
+  "mb": 0.7,
+  "path": "assets/videos/102/surah.mp4",
+  "drive": "102-التكاثر.mp4"
+ },
+ {
+  "n": 103,
+  "name": "العصر",
+  "mb": 0.4,
+  "path": "assets/videos/103/surah.mp4",
+  "drive": "103-العصر.mp4"
+ },
+ {
+  "n": 104,
+  "name": "الهمزة",
+  "mb": 0.8,
+  "path": "assets/videos/104/surah.mp4",
+  "drive": "104-الهمزة.mp4"
+ },
+ {
+  "n": 105,
+  "name": "الفيل",
+  "mb": 0.5,
+  "path": "assets/videos/105/surah.mp4",
+  "drive": "105-الفيل.mp4"
+ },
+ {
+  "n": 106,
+  "name": "قريش",
+  "mb": 0.4,
+  "path": "assets/videos/106/surah.mp4",
+  "drive": "106-قريش.mp4"
+ },
+ {
+  "n": 107,
+  "name": "الماعون",
+  "mb": 0.6,
+  "path": "assets/videos/107/surah.mp4",
+  "drive": "107-الماعون.mp4"
+ },
+ {
+  "n": 108,
+  "name": "الكوثر",
+  "mb": 0.3,
+  "path": "assets/videos/108/surah.mp4",
+  "drive": "108-الكوثر.mp4"
+ },
+ {
+  "n": 109,
+  "name": "الكافرون",
+  "mb": 0.6,
+  "path": "assets/videos/109/surah.mp4",
+  "drive": "109-الكافرون.mp4"
+ },
+ {
+  "n": 110,
+  "name": "النصر",
+  "mb": 0.4,
+  "path": "assets/videos/110/surah.mp4",
+  "drive": "110-النصر.mp4"
+ },
+ {
+  "n": 111,
+  "name": "المسد",
+  "mb": 0.5,
+  "path": "assets/videos/111/surah.mp4",
+  "drive": "111-المسد.mp4"
+ },
+ {
+  "n": 112,
+  "name": "الإخلاص",
+  "mb": 0.2,
+  "path": "assets/videos/112/surah.mp4",
+  "drive": "112-الإخلاص.mp4"
+ },
+ {
+  "n": 113,
+  "name": "الفلق",
+  "mb": 0.4,
+  "path": "assets/videos/113/surah.mp4",
+  "drive": "113-الفلق.mp4"
+ },
+ {
+  "n": 114,
+  "name": "الناس",
+  "mb": 0.4,
+  "path": "assets/videos/114/surah.mp4",
+  "drive": "114-الناس.mp4"
+ }
+]
