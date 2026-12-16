@@ -1,0 +1,7 @@
+# منظومة نُور — متطلبات أدوات البناء والتحقق (Python 3.10+)
+# التثبيت:  python3 -m pip install -r requirements.txt
+Pillow>=10.0          # معالجة الصور وتدقيقها (tools/audit_images.py, fix_dark.py, gen_videos.py ...)
+numpy>=1.24           # حساب الظلام/التشابه في تدقيق الصور
+requests>=2.28        # تنزيل المصادر والتلاوة
+playwright>=1.40      # اختبار الواجهة + tools/verify_all.py
+imageio-ffmpeg>=0.4    # توفير ffmpeg تلقائيًا لأدوات بناء الفيديو (البديل: NOOR_FFMPEG=/path/to/ffmpeg)

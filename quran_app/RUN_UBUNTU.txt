@@ -1,0 +1,66 @@
+════════════════════════════════════════════════════════════
+ نُور — تشغيل المنظومة على سيرفر أوبنتو (أوامر فقط)
+ المجلد المطلوب على السيرفر: مجلد المشروع كاملًا (quran_app)
+════════════════════════════════════════════════════════════
+
+■ ١) تنصيب الحِزم (مرة واحدة)
+sudo apt update && sudo apt install -y python3 nginx rsync
+
+■ ٢) التشغيل الفوري (للتجربة) — من داخل مجلد المشروع
+python3 tools/serve.py 8080
+# للوصول من خارج السيرفر استخدم الواجهة صريحة:
+python3 tools/serve.py 8080 0.0.0.0
+# افتح في المتصفح:  http://IP-السيرفر:8080/index.html
+# للإيقاف: Ctrl+C
+
+■ ٣) فتح المنفذ في الجدار الناري (إن كان مفعّلًا)
+sudo ufw allow 8080/tcp
+
+■ ٤) نسخ المشروع إلى مكان الخدمة الدائمة
+sudo mkdir -p /var/www/noor-quran
+sudo rsync -a --exclude 'tools/commons*' ./ /var/www/noor-quran/
+sudo chown -R root:www-data /var/www/noor-quran
+
+■ ٥) التشغيل الدائم كخدمة (يعمل بعد إعادة التشغيل)
+sudo tee /etc/systemd/system/noor-quran.service >/dev/null <<'UNIT'
+[Unit]
+Description=Noor Quran server
+After=network.target
+
+[Service]
+User=www-data
+WorkingDirectory=/var/www/noor-quran
+ExecStart=/usr/bin/python3 /var/www/noor-quran/tools/serve.py 8080 127.0.0.1
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
+UNIT
+
+sudo systemctl daemon-reload
+sudo systemctl enable --now noor-quran
+
+■ ٦) أوامر المتابعة
+sudo systemctl status noor-quran       # الحالة
+sudo systemctl restart noor-quran      # إعادة تشغيل
+sudo systemctl stop noor-quran         # إيقاف
+journalctl -u noor-quran -f            # السجلات
+
+■ ٧) فتح المنفذ ٨٠ عبر nginx (اختياري، ليعمل بدون :8080)
+sudo cp deploy/nginx-noor.conf /etc/nginx/sites-available/noor-quran
+sudo ln -sf /etc/nginx/sites-available/noor-quran /etc/nginx/sites-enabled/
+sudo rm -f /etc/nginx/sites-enabled/default
+sudo sed -i 's/quran.example.com/_/' /etc/nginx/sites-available/noor-quran
+sudo nginx -t && sudo systemctl reload nginx && sudo ufw allow 'Nginx Full'
+
+■ ٨) HTTPS بنطاق (اختياري)
+sudo apt install -y certbot python3-certbot-nginx
+sudo certbot --nginx -d your-domain.com
+
+■ ٩) فحص سريع بعد التشغيل
+curl -I http://127.0.0.1:8080/index.html                       # 200
+curl -s -o /dev/null -w "%{http_code}\n" -r 0-99 \
+  http://127.0.0.1:8080/assets/audio/minshawi/1/001.mp3        # 206
+
+ملاحظة: لا تشغّل python3 -m http.server؛ فهو لا يدعم Range
+فتتوقف المزامنة الدقيقة للصوت والفيديو. استخدم tools/serve.py أو nginx.

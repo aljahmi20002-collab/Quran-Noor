@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#07100d" />
+<title>نور القرآن — منظومة المصحف الذكية | عرض الآيات والتلاوة والفيديو</title>
+<meta name="description" content="منظومة حديثة لعرض آيات القرآن الكريم: صور آيات، تلاوة صوتية متزامنة، وفيديو لكل آية — تصميم احترافي وتجربة قراءة ذكية." />
+<link rel="stylesheet" href="css/fonts.css" />
+<link rel="stylesheet" href="css/style.css" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b1a15'/%3E%3Cpath d='M32 10l4.6 12.4L49 27l-12.4 4.6L32 44l-4.6-12.4L15 27l12.4-4.6z' fill='%23d4af5f'/%3E%3Ccircle cx='32' cy='48' r='3' fill='%23d4af5f'/%3E%3C/svg%3E" />
+</head>
+<body>
+
+<!-- ============ شاشة التحميل ============ -->
+<div id="boot" class="boot">
+  <div class="boot-inner">
+    <div class="boot-mark">۞</div>
+    <h1>نور القرآن</h1>
+    <p>منظومة المصحف الذكية</p>
+    <div class="boot-bar"><span></span></div>
+  </div>
+</div>
+
+<div class="shell" id="shell">
+
+  <!-- ============ الشريط الجانبي ============ -->
+  <aside class="sidebar" id="sidebar">
+    <div class="sb-head">
+      <a class="brand" href="#" id="brandHome">
+        <span class="brand-glyph">۞</span>
+        <span class="brand-txt"><b>نور القرآن</b><i>المصحف الذكي</i></span>
+      </a>
+      <button class="icon-btn sb-close" id="sbClose" aria-label="إغلاق">✕</button>
+    </div>
+
+    <div class="sb-search">
+      <svg viewBox="0 0 24 24" class="ic"><path d="M10 4a6 6 0 104.2 10.3l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+      <input id="surahSearch" type="search" placeholder="ابحث عن سورة…" autocomplete="off" />
+    </div>
+
+    <div class="sb-filters" id="sbFilters">
+      <button class="chip active" data-filter="all">الكل</button>
+      <button class="chip" data-filter="media">متعددة الوسائط</button>
+      <button class="chip" data-filter="makki">مكية</button>
+      <button class="chip" data-filter="madani">مدنية</button>
+      <button class="chip" data-filter="fav">★ محفوظاتي</button>
+    </div>
+
+    <div class="sb-list" id="surahList"></div>
+
+    <div class="sb-foot">
+      <div class="sb-stat"><b id="statSurahs">114</b><span>سورة</span></div>
+      <div class="sb-stat"><b id="statAyahs">6236</b><span>آية</span></div>
+      <div class="sb-stat"><b id="statMedia">23</b><span>بصوت وصورة</span></div>
+    </div>
+  </aside>
+  <div class="scrim" id="scrim"></div>
+
+  <!-- ============ المحتوى ============ -->
+  <main class="main">
+    <header class="topbar">
+      <div class="tb-right">
+        <button class="icon-btn only-mobile" id="sbOpen" aria-label="القائمة">☰</button>
+        <button class="icon-btn" id="homeBtn" title="الرئيسية">
+          <svg viewBox="0 0 24 24" class="ic"><path d="M12 3l9 8h-3v9h-5v-6H11v6H6v-9H3z"/></svg>
+        </button>
+        <div class="tb-title">
+          <h2 id="tbTitle">المصحف الذكي</h2>
+          <span id="tbSub">اختر سورة للبدء</span>
+        </div>
+      </div>
+
+      <div class="tb-center">
+        <nav class="modes" id="modes">
+          <button class="mode active" data-mode="read">قراءة</button>
+          <button class="mode" data-mode="ayah">آية آية</button>
+          <button class="mode" data-mode="video">فيديو</button>
+        </nav>
+      </div>
+
+      <div class="tb-left">
+        <button class="sync-pill" id="syncPill" title="دقة مزامنة التلاوة مع الآيات">
+          <span class="dot"></span><b id="syncConf">—</b><i>مزامنة</i>
+        </button>
+        <button class="icon-btn" id="globalSearchBtn" title="بحث في كل القرآن (/)">
+          <svg viewBox="0 0 24 24" class="ic"><path d="M10 4a6 6 0 104.2 10.3l4.3 4.3 1.4-1.4-4.3-4.3A6 6 0 0010 4zm0 2a4 4 0 110 8 4 4 0 010-8z"/></svg>
+        </button>
+        <div class="fontctl">
+          <button class="icon-btn" id="fontDown" title="تصغير الخط">أ−</button>
+          <button class="icon-btn" id="fontUp" title="تكبير الخط">أ+</button>
+        </div>
+        <button class="icon-btn" id="themeBtn" title="تبديل المظهر">
+          <svg viewBox="0 0 24 24" class="ic"><path d="M12 3a9 9 0 108.9 10.5A7 7 0 0112 3z"/></svg>
+        </button>
+        <button class="icon-btn" id="fsBtn" title="ملء الشاشة">
+          <svg viewBox="0 0 24 24" class="ic"><path d="M4 9V4h5v2H6v3zm11-5h5v5h-2V6h-3zM4 15h2v3h3v2H4zm14 0h2v5h-5v-2h3z"/></svg>
+        </button>
+      </div>
+    </header>
+
+    <!-- شريط تقدم القراءة -->
+    <div class="read-progress" id="readProgress"><span></span></div>
+
+    <div class="stage" id="stage">
+
+      <!-- ======== الرئيسية ======== -->
+      <section class="view home active" id="viewHome">
+        <div class="hero">
+          <div class="hero-glow"></div>
+          <div class="hero-inner">
+            <div class="hero-badge">۞ منظومة المصحف الذكية</div>
+            <h1>القرآن الكريم <span>بصوتٍ وصورةٍ وفيديو</span></h1>
+            <p><b>صورة لكل آية في ١١٤ سورة</b> (٦٢٣٦ صورة) • تلاوة لكل سورة: ٣٨ سورة بملفات محلية آية بآية (تزامن ١٠٠٪)، و٧٦ بثًّا آية بآية بثلاثة قرّاء • فيديو آية-آية لـ ٣٨ سورة (جزء عمّ كاملًا)</p>
+            <div class="hero-actions">
+              <button class="btn primary" id="heroContinue">تابع القراءة</button>
+              <button class="btn ghost" id="heroRandom">آية عشوائية</button>
+              <button class="btn ghost" id="heroSearch">بحث في كل القرآن</button>
+            </div>
+            <div class="coverage" id="coverage"></div>
+            <div class="hero-stats">
+              <div><b id="hStatSurahs">114</b><span>سورة</span></div>
+              <div><b id="hStatAyahs">6236</b><span>آية</span></div>
+              <div><b id="hStatMedia">114</b><span>سورة مصوّرة كاملة</span></div>
+              <div><b id="hStatLocal">23</b><span>سورة بتلاوة محلية</span></div>
+              <div><b id="hStatVideos">0</b><span>فيديو آية</span></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="home-section" id="continueCard"></div>
+
+        <div class="home-section">
+          <div class="sec-head">
+            <h3>سورٌ مكتملة الوسائط</h3>
+            <p>صورة لكل آية في ١١٤ سورة (٦٢٣٦ صورة) + تلاوة محلية + فيديو آية آية</p>
+            <div class="media-search"><input type="search" id="mediaSearch" placeholder="ابحث عن سورة… (مثال: البقرة)"><button class="btn primary sm" id="mediaOpenFirst">افتح صور أول سورة</button></div>
+          </div>
+          <div class="media-grid" id="mediaGrid"></div>
+        </div>
+
+        <div class="home-section">
+          <div class="sec-head">
+            <h3>الفهرس الكامل</h3>
+            <div class="juz-filter" id="juzFilter"></div>
+          </div>
+          <div class="surah-grid" id="surahGrid"></div>
+        </div>
+
+        <footer class="site-foot">
+          <div class="foot-mark">۞</div>
+          <p>نور القرآن — منظومة المصحف الذكية • نُصوص الآيات بالرسم العثماني (رواية حفص عن عاصم) • التلاوة: مشاري العفاسي، الحصري، والمنشاوي • الصور المضافة بتراخيص حرة من Wikimedia Commons</p>
+          <p class="muted">الأنماط الصوتية للآيات تقديرية ومحسوبة من فواصل الصمت في التلاوة، وتُستخدم لمزامنة العرض.</p>
+          <button class="btn ghost sm" id="openCredits" style="margin-top:14px">إسنادات الصور والتراخيص (٦٢٣٦ صورة)</button>
+        </footer>
+      </section>
+
+      <!-- ======== قراءة ======== -->
+      <section class="view read" id="viewRead">
+        <article class="surah-head" id="surahHead"></article>
+        <article class="mushaf" id="mushaf"></article>
+        <nav class="surah-nav" id="surahNav"></nav>
+      </section>
+
+      <!-- ======== آية آية ======== -->
+      <section class="view ayah" id="viewAyah">
+        <div class="ayah-toolbar">
+          <div class="at-right">
+            <h3 id="ayahTitle">—</h3>
+            <span id="ayahMeta"></span>
+          </div>
+          <div class="at-left">
+            <button class="tog active" data-act="img" id="togImg">الصور</button>
+            <button class="tog" data-act="hifz" id="togHifz">وضع الحفظ</button>
+            <button class="tog" data-act="mood" id="togMood">تكبير الصورة</button>
+            <button class="tog tafsir-toggle" data-act="tafsir" id="togTafsir">التفسير</button>
+          </div>
+        </div>
+        <div class="ayah-feed" id="ayahFeed"></div>
+      </section>
+
+      <!-- ======== فيديو ======== -->
+      <section class="view video" id="viewVideo">
+        <div class="video-wrap">
+          <div class="video-stage" id="videoStage">
+            <video id="surahVideo" playsinline preload="metadata" controls></video>
+            <div class="video-empty" id="videoEmpty">
+              <div class="ve-glyph">🎬</div>
+              <h3>فيديو هذه السورة غير مُنتَج بعد</h3>
+              <p>يمكنك توليده الآن من صور الآيات وتلاوة المنشاوي المحلية — يُبنى دقيقة بدقيقة داخل المتصفح ويعمل دون إنترنت.</p>
+              <div class="ve-actions">
+                <button class="btn primary" id="veGenerate">🎬 توليد الفيديو الآن</button>
+                <button class="btn ghost" id="veGoAyah">عرض آية آية</button>
+                <button class="btn ghost" id="veGenerateAll" title="توليد فيديو كل سورة لا فيديو لها (Ctrl+Shift+D يبدّل الوضع التجريبي)">🎬 توليد كل السور الناقصة</button>
+              </div>
+              <div class="ve-progress" id="veProgress" hidden>
+                <div class="vep-bar"><i id="vepFill"></i></div>
+                <div class="vep-lines">
+                  <span id="vepText">جارٍ التحضير…</span>
+                  <span id="vepCount"></span>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="video-side">
+            <div class="vs-head">
+              <h3 id="videoTitle">—</h3>
+              <span id="videoMeta"></span>
+            </div>
+            <div class="vs-source" id="vsSource" hidden>
+              <span class="vsrc-dot"></span>
+              <span id="vsSourceText">—</span>
+              <button class="vsrc-save" id="vsSave" title="حفظ الفيديو في assets/videos داخل المشروع">💾 حفظ في المشروع</button>
+              <button class="vsrc-clear" id="vsSourceClear" title="عودة إلى فيديو المشروع">✕</button>
+            </div>
+            <div class="vs-now" id="videoNow">
+              <div class="vn-row"><span>الآية المعروضة الآن</span><b id="vnAyah">—</b></div>
+              <p class="vn-text" id="vnText">—</p>
+              <div class="vn-sync"><span id="vnSync">—</span> <i id="vnMethod"></i></div>
+            </div>
+            <div class="vs-chapters" id="videoChapters"></div>
+            <button class="btn ghost vs-gen" id="vsGenerate">🎬 توليد فيديو هذه السورة</button>
+            <div class="vs-foot">
+              <a class="btn ghost sm" id="videoDownload" download>تنزيل الفيديو</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+    </div>
+  </main>
+</div>
+
+<!-- ============ مشغّل الصوت ============ -->
+<div class="player" id="player">
+  <div class="pl-progress" id="plProgress"><span class="buf"></span><span class="played"></span><i class="knob"></i></div>
+  <div class="pl-body">
+    <div class="pl-info">
+      <div class="pl-cover" id="plCover">۞</div>
+      <div class="pl-text">
+        <b id="plTitle">—</b>
+        <span id="plSub">—</span>
+      </div>
+    </div>
+    <div class="pl-controls">
+      <button class="icon-btn" id="plPrev" title="الآية السابقة">⏮</button>
+      <button class="pl-play" id="plPlay" title="تشغيل / إيقاف">
+        <svg viewBox="0 0 24 24" class="ic-play"><path d="M8 5v14l11-7z"/></svg>
+        <svg viewBox="0 0 24 24" class="ic-pause"><path d="M6 5h4v14H6zm8 0h4v14h-4z"/></svg>
+      </button>
+      <button class="icon-btn" id="plNext" title="الآية التالية">⏭</button>
+      <button class="icon-btn" id="plRepeat" title="تكرار الآية">🔁 <i>1</i></button>
+    </div>
+    <div class="pl-extra">
+      <span class="pl-time" id="plTime">٠:٠٠ / ٠:٠٠</span>
+      <select id="plSpeed" class="pl-speed" title="سرعة التلاوة">
+        <option value="0.75">٠٫٧٥×</option>
+        <option value="0.9">٠٫٩×</option>
+        <option value="1" selected>١×</option>
+        <option value="1.15">١٫١٥×</option>
+        <option value="1.3">١٫٣×</option>
+      </select>
+      <button class="icon-btn" id="plMute" title="كتم">🔈</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ نافذة البحث الشامل ============ -->
+<div class="modal" id="searchModal">
+  <div class="modal-card">
+    <div class="modal-head">
+      <input id="globalSearchInput" type="search" placeholder="ابحث في آيات القرآن كاملًا… (مثال: الرحمن، الصبر، إن الله)" autocomplete="off" />
+      <button class="icon-btn" id="searchClose">✕</button>
+    </div>
+    <div class="modal-hint">بحث فوري ذكي يتجاهل التشكيل ورسم الهمزات • <span id="searchCount">٠</span> نتيجة</div>
+    <div class="search-results" id="searchResults"></div>
+  </div>
+</div>
+
+<!-- ============ نافذة الآية ============ -->
+<div class="modal" id="ayahModal">
+  <div class="modal-card ayah-card-modal">
+    <div class="modal-head">
+      <h3 id="amTitle">—</h3>
+      <button class="icon-btn" id="amClose">✕</button>
+    </div>
+    <div class="am-body" id="amBody"></div>
+    <div class="am-tafsir" id="amTafsir"></div>
+    <div class="am-actions">
+      <button class="btn ghost sm" id="amCopy">نسخ الآية</button>
+      <button class="btn ghost sm" id="amSave">حفظ الآية (صورة)</button>
+      <button class="btn ghost sm" id="amShare">مشاركة</button>
+      <button class="btn primary sm" id="amPlay">تشغيل من هنا</button>
+    </div>
+  </div>
+</div>
+
+<!-- ============ نافذة الإسنادات ============ -->
+<div class="modal" id="creditsModal">
+  <div class="modal-card credits-card">
+    <div class="modal-head">
+      <h3>إسنادات الصور والتراخيص</h3>
+      <button class="icon-btn" id="crClose">✕</button>
+    </div>
+    <div class="modal-hint">الصور المضافة موثّقة بمصوّرها ورخصتها من Wikimedia Commons (حرة)، وما بقي من الأرشيف الأصلي مذكور بوضوح أنه من أرشيف المصدر.</div>
+    <div class="cr-head"><input type="search" id="crSearch" placeholder="ابحث باسم السورة أو رقمها أو المصوّر…"><span id="crCount" class="cr-count">—</span></div>
+    <div class="credits-list" id="creditsList"></div>
+  </div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="js/data.js"></script>
+<script src="js/credits.js"></script>
+<script src="js/mp4-muxer.js"></script>
+<script src="js/webm-muxer.js"></script>
+<script src="js/tafsir.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
